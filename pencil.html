@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pencil</title>
+  <link rel="stylesheet" href="pencil.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo"><strong>✏</strong> Pencil</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#buy">Buy Now</a></li>
+      </ul>
+
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero reveal" id="home">
+    <div class="hero-text">
+      <h1>Write Your Ideas with Style</h1>
+      <p>
+        Discover the smooth, elegant, and reliable pencil designed for
+        students, artists, and creators.
+      </p>
+      <a href="#buy" class="btn">Get Yours</a>
+
+      <div class="product-options">
+        <button class="pencil-type active" data-img="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80">Classic</button>
+        <button class="pencil-type" data-img="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=800&q=80">Sketch</button>
+        <button class="pencil-type" data-img="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=80">Study</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img id="mainProductImage" src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=80" alt="Pencil Image">
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features reveal" id="features">
+    <h2>Why Choose Our Pencil?</h2>
+    <div class="feature-boxes">
+      <div class="box">
+        <h3>✍ Smooth Writing</h3>
+        <p>Enjoy clean and effortless writing every single time.</p>
+      </div>
+      <div class="box">
+        <h3>🎨 Perfect for Drawing</h3>
+        <p>Ideal for sketching, shading, and creative artwork.</p>
+      </div>
+      <div class="box">
+        <h3>🌱 Eco Friendly</h3>
+        <p>Made with sustainable wood and quality materials.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about reveal" id="about">
+    <div class="about-content">
+      <h2>About the Pencil</h2>
+      <p>
+        Our premium pencil combines simplicity, beauty, and performance.
+        Whether you're taking notes in class, designing your next masterpiece,
+        or planning your future, this pencil is your perfect companion.
+      </p>
+    </div>
+  </section>
+
+  <!-- Buy Section -->
+  <section class="cta reveal" id="buy">
+    <h2>Ready to Start Writing?</h2>
+    <p>Get your favorite pencil today and bring your ideas to life.</p>
+
+    <div class="quantity-box">
+      <button id="minus">-</button>
+      <span id="quantity">1</span>
+      <button id="plus">+</button>
+    </div>
+
+    <p class="price-text">Total Price: <strong>$<span id="price">2</span></strong></p>
+
+    <a href="#" id="buyNowBtn" class="btn">Buy Now</a>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter reveal">
+    <h2>Stay Updated</h2>
+    <p>Subscribe for pencil news, offers, and creative inspiration.</p>
+
+    <form id="newsletterForm">
+      <input type="email" id="email" placeholder="Enter your email" required />
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <p id="message"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Pencil Co. All Rights Reserved.</p>
+  </footer>
+
+  <script src="pencil.js"></script>
+</body>
+</html>
