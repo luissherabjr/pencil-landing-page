@@ -82,9 +82,7 @@ Add shopping cart sidebar
 Add checkout page
 👨‍💻 Author
 
-Your Name Here
-
-GitHub: yourusername
+Luis Sherab Jr.
 
 📄 License
 
